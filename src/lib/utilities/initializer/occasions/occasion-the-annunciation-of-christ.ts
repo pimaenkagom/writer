@@ -38,7 +38,7 @@ export const textTheHymnTheCounselThatExistedFromEternity = await makeMultilingu
 	'573089D5-4869-4605-AE3B-5C5EA5DB89EB',
 	'Ὁ Ὕμνος Βουλὴν προαιώνιον',
 	'56DCBFF4-BB8E-4E65-A3BF-A249CDCB8C5C',
-	'Ⲡⲓϫⲱ ϫⲉ Ⲃⲟⲩⲗⲏⲛ ⲡⲣⲟⲁⲓⲱⲛⲓⲟⲛ',
+	'Ⲡⲓϫⲱ ϫⲉ Ⲃⲟⲩⲗⲏⲛ ⲡ̀ⲣⲟⲁⲓⲱ̀ⲛⲓⲟⲛ',
 	'DB623F91-BDA5-4FE6-94E9-20E49318C143',
 	'اللَّحْنُ الْمَشُورَةَ الَّتِي كَانَتْ مُنْذُ الْأَزَلِ',
 	'EE89DC29-E543-490D-AE2E-3B824A34AA40',

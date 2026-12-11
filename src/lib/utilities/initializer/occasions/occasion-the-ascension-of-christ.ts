@@ -1,8 +1,13 @@
 import type { Basenode } from '$lib/models/basenode.model';
 import { ContentType } from '$lib/models/content-type.model';
 import { NodeType } from '$lib/models/node-type.model';
-import { makeMultilingualTextWithId } from '$lib/utilities/initializer/constructors';
+import {
+	makeMultilingualTextWithId,
+	makeMultilingualTextWithIdWithoutGreek,
+	setChildren
+} from '$lib/utilities/initializer/constructors';
 import { registerNode } from '$lib/utilities/initializer/registry';
+import { sectionTheHymnChristHasAscended } from '$lib/utilities/initializer/shared/section-the-hymn-christ-has-ascended';
 
 export const textTheHymnsForTheAscensionOfChristBeforeTheReadingOfThePsalmAndTheGospel =
 	await makeMultilingualTextWithId(
@@ -39,3 +44,59 @@ export const chapterTheHymnsForTheAscensionOfChristBeforeTheReadingOfThePsalmAnd
 		valueType: ContentType.MultilingualText,
 		children: []
 	});
+
+export const textTheHymnHeBowedTheHeavenAndCameDown = await makeMultilingualTextWithIdWithoutGreek(
+	'EA8E5FF0-7F54-412D-932F-F2D5FDB267D6',
+	'D9F950ED-BB33-473B-8B60-D5555D355399',
+	'Ⲡⲓϫⲱ ϫⲉ Ⲁϥⲣⲉⲕ ⲧ̀ⲫⲉ ⲁϥⲓ̀ ⲉ̀ⲡⲉⲥⲏⲧ',
+	'4A9C7392-988C-487B-90BE-F583977216B2',
+	'اللَّحْنُ طَأْطَأَ السَّمَاءَ وَنَزَلَ',
+	'84BB68D4-6686-496D-8783-D5C5AFEF94FD',
+	'The Hymn He Bowed the Heaven and Came Down',
+	'96786562-D5DE-4A91-AE68-F10EE8B24C59',
+	'Das Lied Er neigte den Himmel und kam herab'
+);
+
+textTheHymnHeBowedTheHeavenAndCameDown.texts.coptic.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheHymnHeBowedTheHeavenAndCameDown.texts.arabic.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheHymnHeBowedTheHeavenAndCameDown.texts.english.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheHymnHeBowedTheHeavenAndCameDown.texts.german.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+
+export const sectionTheHymnHeBowedTheHeavenAndCameDown = registerNode<Basenode>({
+	id: '45F5B9DE-96CC-467E-A6B6-488B42FC3BF3',
+	users: [],
+	type: NodeType.Section,
+	value: textTheHymnHeBowedTheHeavenAndCameDown.id,
+	valueType: ContentType.MultilingualText,
+	children: []
+});
+
+export const textTheProcessionForTheAscensionOfChrist = await makeMultilingualTextWithId(
+	'125DA559-F1BF-4CA6-90EE-FEDC80A75FB8',
+	'2FB50480-4F4A-4FE4-8EA4-FFD9A10C4A5C',
+	'Ἡ Περιφορὰ διὰ τὴν Ἀνάληψιν τοῦ Χριστοῦ',
+	'87BE6A83-F60B-4E56-8F54-96E2E165AC60',
+	'Ⲡⲓⲕⲱϯ ⲉⲑⲃⲉ ϯⲁ̀ⲛⲁⲗⲏⲙⲯⲓⲥ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ',
+	'80304B72-31B9-4122-8E0A-F716E0C5F053',
+	'دَوْرَةُ صُعُودِ الْمَسِيحِ',
+	'56FBB2FE-AC3A-49E7-8B1B-51E6B1954ED4',
+	'The Procession for the Ascension of Christ',
+	'295C1C4B-5F83-48AC-8E52-31D42C6D2DD6',
+	'Der Festzug für die Himmelfahrt Christi'
+);
+
+export const sectionTheProcessionForTheAscensionOfChrist = registerNode<Basenode>({
+	id: 'FF194766-5F1A-460B-865F-1E2EF17A582B',
+	users: [],
+	type: NodeType.Section,
+	value: textTheProcessionForTheAscensionOfChrist.id,
+	valueType: ContentType.MultilingualText,
+	children: []
+});
+
+setChildren(chapterTheHymnsForTheAscensionOfChristBeforeTheReadingOfThePsalmAndTheGospel, [
+	[sectionTheHymnHeBowedTheHeavenAndCameDown],
+	[sectionTheProcessionForTheAscensionOfChrist],
+	[sectionTheHymnChristHasAscended]
+]);

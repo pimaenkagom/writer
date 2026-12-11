@@ -159,7 +159,7 @@ provide a text with no Greek original.
   epithet, e.g. `ⲡⲉϥⲕⲉϣⲫⲏⲣ ⲛ̀ⲗⲓⲧⲟⲩⲣⲅⲟⲥ`.
 - **Exception — quoted incipits:** when a title quotes the opening words of
   a hymn or response, introduce the quote with `ϫⲉ` and capitalize the
-  first word of the quote, e.g. `Ⲡⲓϫⲱ ϫⲉ Ⲭⲣⲓⲥⲧⲟⲥ ⲁⲛⲉⲥⲧⲏ`,
+  first word of the quote, e.g. `Ⲡⲓϫⲱ ϫⲉ Ⲭ̀ⲣⲓⲥⲧⲟⲥ ⲁ̀ⲛⲉⲥⲧⲏ`,
   `Ⲡⲓϫⲱ ϫⲉ Ⲕ̀ⲥⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ`, `Ϯⲉⲣⲟⲩⲱ ⲛ̀ⲧⲉ ⲡⲓⲗⲁⲟⲥ ϫⲉ Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ …`.
 - **Jenkim** (ϫⲉⲛⲕⲓⲙ, combining grave accent U+0300, rendered as a small
   stroke over the letter): required on (a) the native one-consonant
@@ -175,23 +175,22 @@ provide a text with no Greek original.
   entire syllable by itself**, i.e. it is followed by a consonant + vowel
   (or stands alone): e.g. `ⲉ̀ⲃⲟⲗ` (ⲉ-ⲃⲟⲗ), `ⲉ̀ϩ̀ⲣⲏⲓ`, `ⲉ̀ⲡⲓϣ̀ⲗⲏⲗ`,
   `ⲡⲓϣⲁⲉ̀ⲛⲉϩ` (ϣⲁ-ⲉ-ⲛⲉϩ), `Ⲡⲓⲁ̀ⲛⲁⲅⲛⲱⲥⲧⲏⲥ` (ⲁ-ⲛⲁⲅ-…), the vocative `ⲱ̀`.
+  This also holds **inside a word** when the vowel directly follows another
+  vowel (hiatus): `ϯⲇⲓⲁ̀ⲑⲏⲕⲏ` (ⲇⲓ-ⲁ-ⲑⲏ-ⲕⲏ), `ⲡⲓⲇⲓⲁ̀ⲕⲱⲛ`, `ϯⲑⲉⲟ̀ⲫⲁⲛⲓⲁ`,
+  `ϯⲕⲩⲣⲓⲁ̀ⲕⲏ`, `Ⲡⲁⲟ̀ⲡⲓ`, `Ⲡⲁⲱ̀ⲛⲓ`, `ⲡ̀ⲣⲟⲁⲓⲱ̀ⲛⲓⲟⲛ`.
   **No jenkim** when the vowel belongs to a closed syllable with a following
   consonant, e.g. `ⲛⲓⲁⲅⲅⲉⲗⲟⲥ` (ⲁⲅ-ⲅⲉ-ⲗⲟⲥ), `ⲛ̀ⲁⲣⲭⲏⲁⲅⲅⲉⲗⲟⲥ`, `ⲡⲓⲉⲣⲫⲉⲓ`
   (ⲉⲣ-ⲫⲉⲓ) — not `ⲛⲓⲁ̀ⲅⲅⲉⲗⲟⲥ`.
-- **Greek text in Coptic script:** Greek sentences and Greek partial
-  sentences (e.g. the Trisagion, `Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ`) get **no jenkim at all**,
-  even though some modern liturgical books add them. As soon as a Greek word
-  is integrated into a Coptic sentence in any way (Coptic article, e.g.
-  `ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ`, which already counts as adapted; Coptic
-  conjugation such as `ⲁⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ`, declension and so on), the Coptic jenkim
-  rules above apply to it in full. The same holds for Greek words without any
-  Coptic morphology (adverbs, particles) as long as they stand in their place
-  according to Coptic grammar, i.e. are integrated into a Coptic phrase, e.g.
-  `ⲡⲉⲕⲗⲁⲟⲥ ⲅⲁⲣ`, `Ⲕ̀ⲥⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ`.
+- **Greek text in Coptic script:** no distinction is made between Coptic
+  and Greek words or sentences. The jenkim rules above apply to **everything**
+  written in Coptic script: Greek loanwords, Greek words inside a Coptic
+  phrase (`ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ`, `ⲁⲣⲓⲡ̀ⲣⲉⲥⲃⲉⲩⲓⲛ`, `Ⲕ̀ⲥⲙⲁⲣⲱⲟⲩⲧ ⲁ̀ⲗⲏⲑⲱⲥ`) and whole
+  Greek sentences or partial sentences such as the Trisagion or
+  `Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ`.
 - **ⲛ̀ → ⲙ̀ before labials:** the one-consonant particle ⲛ̀ (genitive,
   object marker, etc.) assimilates to **ⲙ̀** before ⲡ, ⲙ, ⲫ, ⲯ, and it is
   always written attached to the following word, never as a separate word
-  (`ⲙ̀ⲡⲓⲕⲁⲑⲟⲗⲓⲕⲟⲛ`, `ⲙ̀ⲡⲓⲯⲁⲗⲙⲟⲥ`, `ⲙ̀ⲡⲁⲣⲑⲉⲛⲓⲕⲟⲛ`, `ⲙ̀Ⲡⲁⲱⲛⲓ` — not
+  (`ⲙ̀ⲡⲓⲕⲁⲑⲟⲗⲓⲕⲟⲛ`, `ⲙ̀ⲡⲓⲯⲁⲗⲙⲟⲥ`, `ⲙ̀ⲡⲁⲣⲑⲉⲛⲓⲕⲟⲛ`, `ⲙ̀Ⲡⲁⲱ̀ⲛⲓ` — not
   `ⲛ̀ ⲡⲓⲕⲁⲑⲟⲗⲓⲕⲟⲛ`).
 - **ⲛ̀ + noun** ("X who/that is a Y") only makes sense when the head noun
   can literally *be* the second noun (e.g. a person who is a minister:
@@ -284,9 +283,13 @@ provide a text with no Greek original.
 Terminology questions the user has postponed. Remind the user briefly when
 working on the affected sections, and remove an item once it is resolved.
 
-1. **Pauline Epistle in Coptic:** keep `ϯⲉⲡⲓⲥⲧⲟⲗⲏ ⲛ̀ⲧⲉ Ⲡⲁⲩⲗⲟⲥ` or switch to the
+1. **Pauline Epistle in Coptic:** keep `ϯⲉ̀ⲡⲓⲥⲧⲟⲗⲏ ⲛ̀ⲧⲉ Ⲡⲁⲩⲗⲟⲥ` or switch to the
    lectionary short name `Ⲡⲓⲁ̀ⲡⲟⲥⲧⲟⲗⲟⲥ` ("the Apostle"), parallel to
    `Ⲡⲓⲕⲁⲑⲟⲗⲓⲕⲟⲛ` / `Ⲡⲓⲡ̀ⲣⲁⲝⲓⲥ`.
 2. **ⲕⲉ- with or without Ⲟⲩ:** currently bare at the start of headings and
    `ⲟⲩⲕⲉ-` inside a phrase (see above). Still to be researched, including the
    unusual jenkim in `Ⲕⲉⲉ̀ⲣⲟⲩⲱ ⲛ̀ⲧⲉ ϯⲟⲙⲟⲗⲟⲅⲓⲁ` (`ⲉⲣⲟⲩⲱ` elsewhere has none).
+3. **Jenkim on Greek sentences:** currently whole Greek sentences in Coptic
+   script follow the same jenkim rules as Coptic (e.g. `Ⲭ̀ⲣⲓⲥⲧⲟⲥ ⲁ̀ⲛⲉⲥⲧⲏ`,
+   `Ⲏ̀ ⲅⲉⲛⲛⲏⲥⲓⲥ ⲥⲟⲩ Ⲭ̀ⲣⲓⲥⲧⲉ ⲟ̀ Ⲑⲉⲟⲥ ⲏ̀ⲙⲱⲛ`). The user wants to reconsider
+   whether Greek sentences should be treated differently after all.

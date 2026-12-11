@@ -1006,7 +1006,7 @@ export const textTheResponseLordHaveMercy = await makeMultilingualTextWithId(
 	'032347BF-AF1A-4435-84A2-2061DCA94FC2',
 	'Ἡ Ἀπόκρισις Κύριε, ἐλέησον',
 	'264517F5-BE0D-4BE4-9201-DB56DDE8F644',
-	'Ϯⲉⲣⲟⲩⲱ ϫⲉ Ⲕⲩⲣⲓⲉ ⲉⲗⲉⲏⲥⲟⲛ',
+	'Ϯⲉⲣⲟⲩⲱ ϫⲉ Ⲕⲩⲣⲓⲉ ⲉ̀ⲗⲉⲏ̀ⲥⲟⲛ',
 	'448919DB-F4D2-42D1-8638-B17AB10A0E3D',
 	'مَرَدُّ يَا رَبُّ ارْحَمْ',
 	'B9473E4B-6A16-4ADC-8945-E6C4A5E18D97',

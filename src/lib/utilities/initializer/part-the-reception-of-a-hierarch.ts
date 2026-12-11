@@ -4,13 +4,14 @@ import { NodeType } from '$lib/models/node-type.model';
 import { makeMultilingualTextWithId, setChildren } from '$lib/utilities/initializer/constructors';
 import { registerNode } from '$lib/utilities/initializer/registry';
 import { sectionTheHymnBlessedAreYouIndeed } from '$lib/utilities/initializer/shared/section-the-hymn-blessed-are-you-indeed';
+import { sectionTheHymnChristHasAscended } from '$lib/utilities/initializer/shared/section-the-hymn-christ-has-ascended';
 
 export const textTheReceptionOfAPatriarchMetropolitanOrBishop = await makeMultilingualTextWithId(
 	'3584475F-391D-4E1E-9782-216AAB172CDA',
 	'5B2C231E-6432-40CE-8323-E9939AE3E933',
 	'Ἡ Ὑποδοχὴ Πατριάρχου, Μητροπολίτου ἢ Ἐπισκόπου',
 	'B7CB326E-EA15-4C48-93DC-34F114328B09',
-	'Ⲡⲓϣⲱⲡ ⲉ̀ⲣⲟϥ ⲛ̀ⲟⲩⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ ⲓⲉ ⲟⲩⲙⲏⲧⲣⲟⲡⲟⲗⲓⲧⲏⲥ ⲓⲉ ⲟⲩⲉⲡⲓⲥⲕⲟⲡⲟⲥ',
+	'Ⲡⲓϣⲱⲡ ⲉ̀ⲣⲟϥ ⲛ̀ⲟⲩⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ ⲓⲉ ⲟⲩⲙⲏⲧⲣⲟⲡⲟⲗⲓⲧⲏⲥ ⲓⲉ ⲟⲩⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ',
 	'2B1843E0-AFC4-48AB-9E86-F4D309BFBDF9',
 	'اِسْتِقْبَالُ بَطْرِيَرْكٍ أَوْ مُطْرَانٍ أَوْ أُسْقُفٍ',
 	'CCC4C56F-D15E-44A9-83E4-54BF1047389C',
@@ -34,7 +35,7 @@ export const textTheReceptionOfAPatriarchMetropolitanOrBishopChapter =
 		'9C6695CC-DFAC-40B9-AE1E-66E7A9D86211',
 		'Ἡ Ὑποδοχὴ Πατριάρχου, Μητροπολίτου ἢ Ἐπισκόπου',
 		'C6888AE9-B537-40CE-90A8-C395E1A5D46E',
-		'Ⲡⲓϣⲱⲡ ⲉ̀ⲣⲟϥ ⲛ̀ⲟⲩⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ ⲓⲉ ⲟⲩⲙⲏⲧⲣⲟⲡⲟⲗⲓⲧⲏⲥ ⲓⲉ ⲟⲩⲉⲡⲓⲥⲕⲟⲡⲟⲥ',
+		'Ⲡⲓϣⲱⲡ ⲉ̀ⲣⲟϥ ⲛ̀ⲟⲩⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ ⲓⲉ ⲟⲩⲙⲏⲧⲣⲟⲡⲟⲗⲓⲧⲏⲥ ⲓⲉ ⲟⲩⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ',
 		'33E38566-0D8D-4F19-856E-3A9DAB6CA473',
 		'اِسْتِقْبَالُ بَطْرِيَرْكٍ أَوْ مُطْرَانٍ أَوْ أُسْقُفٍ',
 		'836A940D-DD3E-425D-A341-97154A7CE461',
@@ -61,7 +62,7 @@ export const textTheHymnChristIsRisen = await makeMultilingualTextWithId(
 	'52255CEC-1792-456A-8B9D-F0DC18275522',
 	'Ὁ Ὕμνος Χριστὸς Ἀνέστη',
 	'4A91B258-3B59-47F9-A725-34A944E7896D',
-	'Ⲡⲓϫⲱ ϫⲉ Ⲭⲣⲓⲥⲧⲟⲥ ⲁⲛⲉⲥⲧⲏ',
+	'Ⲡⲓϫⲱ ϫⲉ Ⲭ̀ⲣⲓⲥⲧⲟⲥ ⲁ̀ⲛⲉⲥⲧⲏ',
 	'41FC44BF-1D8B-47F4-9068-044142EC3EA1',
 	'اللَّحْنُ الْمَسِيحُ قَامَ',
 	'BA7B8609-4847-4804-80E7-4E04795C8721',
@@ -79,35 +80,12 @@ export const sectionTheHymnChristIsRisen = registerNode<Basenode>({
 	children: []
 });
 
-export const textTheHymnChristHasAscended = await makeMultilingualTextWithId(
-	'8C59D05F-B09F-4DE1-A1F3-A6811B4ABC43',
-	'0F554AE0-AE5F-469A-AA45-F2016296E632',
-	'Ὁ Ὕμνος Χριστὸς Ἀνελήφθη',
-	'8A576AC4-E64C-4961-9571-D87F92977437',
-	'Ⲡⲓϫⲱ ϫⲉ Ⲭⲣⲓⲥⲧⲟⲥ ⲁⲛⲁⲗⲏⲯⲓⲛ',
-	'9778D508-21C9-4300-BEA0-E8C349164E6E',
-	'اللَّحْنُ الْمَسِيحُ صَعِدَ',
-	'3C193BD3-ED4A-432E-920A-9FAC0A40BCAB',
-	'The Hymn Christ Has Ascended',
-	'0A18CF0E-C241-4793-AE7F-56B36178D26A',
-	'Das Lied Christus ist aufgefahren'
-);
-
-export const sectionTheHymnChristHasAscended = registerNode<Basenode>({
-	id: 'B6D44DC2-500F-45E3-8233-5C34FCFEAF43',
-	users: [],
-	type: NodeType.Section,
-	value: textTheHymnChristHasAscended.id,
-	valueType: ContentType.MultilingualText,
-	children: []
-});
-
 export const textTheHymnBlessedIsHeWhoComesInTheNameOfTheLord = await makeMultilingualTextWithId(
 	'F0F767C4-6D47-4137-B7B2-DB123D57755C',
 	'2DB7E242-191A-4AF3-99A4-7BA3365F0E0C',
 	'Ὁ Ὕμνος Εὐλογημένος ὁ ἐρχόμενος ἐν ὀνόματι Κυρίου',
 	'7DA68FD0-5957-4F81-9C38-B4C1406BFC7D',
-	'Ⲡⲓϫⲱ ϫⲉ Ⲉⲩⲗⲟⲅⲏⲙⲉⲛⲟⲥ ⲟ ⲉⲣⲭⲟⲙⲉⲛⲟⲥ ⲉⲛ ⲟⲛⲟⲙⲁⲧⲓ Ⲕⲩⲣⲓⲟⲩ',
+	'Ⲡⲓϫⲱ ϫⲉ Ⲉⲩⲗⲟⲅⲏⲙⲉⲛⲟⲥ ⲟ̀ ⲉⲣⲭⲟⲙⲉⲛⲟⲥ ⲉⲛ ⲟ̀ⲛⲟⲙⲁⲧⲓ Ⲕⲩⲣⲓⲟⲩ',
 	'71F5C20D-698F-41E2-8706-F6F3238F9CA4',
 	'اللَّحْنُ مُبَارَكٌ الآتِي بِاسْمِ الرَّبِّ',
 	'B2D7D844-1BB6-4C1E-9C73-8E7BD6D492A0',

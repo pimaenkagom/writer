@@ -55,7 +55,7 @@ export const textTheLitanyForADepartedBishop = await makeMultilingualTextWithId(
 	'C24DC413-B659-4F0D-B2FE-AB92F162F00C',
 	'Ἡ Εὐχὴ ὑπὲρ Ἐπισκόπου Κεκοιμημένου',
 	'F63403AA-55F6-4640-A127-89BC9FBF04B4',
-	'Ϯⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲟⲩⲉⲡⲓⲥⲕⲟⲡⲟⲥ ⲉ̀ⲁϥⲉⲛⲕⲟⲧ',
+	'Ϯⲉⲩⲭⲏ ⲛ̀ⲧⲉ ⲟⲩⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ ⲉ̀ⲁϥⲉⲛⲕⲟⲧ',
 	'5DF0B46A-997F-4DC4-9CB1-2A7EB066D0D2',
 	'أُوشِيَةٌ لِأُسْقُفٍ مُتَنَيِّحٍ',
 	'D234B06B-6104-461E-9A6B-671DF5AF5813',
