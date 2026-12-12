@@ -95,8 +95,112 @@ export const sectionTheProcessionForTheAscensionOfChrist = registerNode<Basenode
 	children: []
 });
 
+export const textTheConclusionOfTheProcessionForTheAscensionOfChrist =
+	await makeMultilingualTextWithId(
+		'F3A77307-3D65-40BE-9BAE-EF0C39C3421B',
+		'5F40ECB4-9EA1-4866-B8EA-B3F659FF147C',
+		'Ἡ Λῆξις τῆς Περιφορᾶς διὰ τὴν Ἀνάληψιν τοῦ Χριστοῦ',
+		'F61A9276-B225-48D7-A3CB-934A42873F51',
+		'Ⲡⲓϫⲱⲕ ⲛ̀ⲧⲉ ⲡⲓⲕⲱϯ ⲉⲑⲃⲉ ϯⲁ̀ⲛⲁⲗⲏⲙⲯⲓⲥ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ',
+		'772D0F5D-8BE5-4405-8385-793439635B23',
+		'خِتَامُ دَوْرَةِ صُعُودِ الْمَسِيحِ',
+		'4EACA94C-E2C0-467D-BD20-BA66019B04A9',
+		'The Conclusion of the Procession for the Ascension of Christ',
+		'7AFB9D1F-81D3-41B1-900A-34B67BFBC4EB',
+		'Der Abschluss des Festzugs für die Himmelfahrt Christi'
+	);
+
+textTheConclusionOfTheProcessionForTheAscensionOfChrist.texts.ancient_greek.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheConclusionOfTheProcessionForTheAscensionOfChrist.texts.coptic.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheConclusionOfTheProcessionForTheAscensionOfChrist.texts.arabic.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheConclusionOfTheProcessionForTheAscensionOfChrist.texts.english.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheConclusionOfTheProcessionForTheAscensionOfChrist.texts.german.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+
+export const sectionTheConclusionOfTheProcessionForTheAscensionOfChrist = registerNode<Basenode>({
+	id: 'D3A344A7-AF87-4497-A0B5-5DCA9F8755E9',
+	users: [],
+	type: NodeType.Section,
+	value: textTheConclusionOfTheProcessionForTheAscensionOfChrist.id,
+	valueType: ContentType.MultilingualText,
+	children: []
+});
+
+export const textTheConcludingHymnOfTheProcessionForTheAscensionOfChrist =
+	await makeMultilingualTextWithId(
+		'25FEC58F-0EA6-45C3-811F-07A57BFF764F',
+		'B7662D22-F87E-44BB-97DE-34B29F3E3115',
+		'Ὁ Ὕμνος τῆς Λήξεως τῆς Περιφορᾶς διὰ τὴν Ἀνάληψιν τοῦ Χριστοῦ',
+		'3A0A74DD-1526-436F-848E-49DBE754CD4C',
+		'Ⲡⲓϫⲱ ⲛ̀ⲧⲉ ⲡⲓϫⲱⲕ ⲛ̀ⲧⲉ ⲡⲓⲕⲱϯ ⲉⲑⲃⲉ ϯⲁ̀ⲛⲁⲗⲏⲙⲯⲓⲥ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ',
+		'6ADFBD72-766F-4D9C-B7EB-5D2BA87E269E',
+		'لَحْنُ خِتَامِ دَوْرَةِ صُعُودِ الْمَسِيحِ',
+		'96DFE383-4FD3-4061-BBE6-D801339BA8AA',
+		'The Concluding Hymn of the Procession for the Ascension of Christ',
+		'D134583B-091F-4E70-AA83-B361896785E0',
+		'Das Lied zum Abschluss des Festzugs für die Himmelfahrt Christi'
+	);
+
+textTheConcludingHymnOfTheProcessionForTheAscensionOfChrist.texts.ancient_greek.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheConcludingHymnOfTheProcessionForTheAscensionOfChrist.texts.coptic.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheConcludingHymnOfTheProcessionForTheAscensionOfChrist.texts.arabic.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheConcludingHymnOfTheProcessionForTheAscensionOfChrist.texts.english.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheConcludingHymnOfTheProcessionForTheAscensionOfChrist.texts.german.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+
+export const sectionTheConcludingHymnOfTheProcessionForTheAscensionOfChrist =
+	registerNode<Basenode>({
+		id: '8DFE3DE2-7AF1-415D-8A5C-85ECCBE0ED81',
+		users: [],
+		type: NodeType.Section,
+		value: textTheConcludingHymnOfTheProcessionForTheAscensionOfChrist.id,
+		valueType: ContentType.MultilingualText,
+		children: []
+	});
+
+export const textTheParalexForTheAscensionOfChrist = await makeMultilingualTextWithId(
+	'069BD47F-4E4F-4F2A-A3A1-FEDDAED6FCAF',
+	'3A9DC040-7F11-4A08-8D63-3ED5C512D979',
+	'Ἡ Παράλεξις διὰ τὴν Ἀνάληψιν τοῦ Χριστοῦ',
+	'22EB6B8F-B249-45D9-BA9C-BC4F4BE69E40',
+	'Ϯⲡⲁⲣⲁⲗⲉⲝⲓⲥ ⲉⲑⲃⲉ ϯⲁ̀ⲛⲁⲗⲏⲙⲯⲓⲥ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ',
+	'279DFCE5-ACED-4CDB-A390-D59470322F0F',
+	'الْبَرْلُكْسُ لِصُعُودِ الْمَسِيحِ',
+	'94BA4BBB-D222-4282-BF45-067CE386914F',
+	'The Paralex for the Ascension of Christ',
+	'4ACF3E05-7DFC-45F7-9F07-D11552B067D2',
+	'Der Paralex für die Himmelfahrt Christi'
+);
+
+textTheParalexForTheAscensionOfChrist.texts.ancient_greek.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheAscensionOfChrist.texts.coptic.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheAscensionOfChrist.texts.arabic.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheAscensionOfChrist.texts.english.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheAscensionOfChrist.texts.german.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+
+export const sectionTheParalexForTheAscensionOfChrist = registerNode<Basenode>({
+	id: '330BA6F4-6EF3-4855-82ED-F0B5BF44ED97',
+	users: [],
+	type: NodeType.Section,
+	value: textTheParalexForTheAscensionOfChrist.id,
+	valueType: ContentType.MultilingualText,
+	children: []
+});
+
 setChildren(chapterTheHymnsForTheAscensionOfChristBeforeTheReadingOfThePsalmAndTheGospel, [
 	[sectionTheHymnHeBowedTheHeavenAndCameDown],
 	[sectionTheProcessionForTheAscensionOfChrist],
-	[sectionTheHymnChristHasAscended]
+	[sectionTheHymnChristHasAscended],
+	[sectionTheConclusionOfTheProcessionForTheAscensionOfChrist],
+	[sectionTheConcludingHymnOfTheProcessionForTheAscensionOfChrist],
+	[sectionTheParalexForTheAscensionOfChrist]
 ]);
