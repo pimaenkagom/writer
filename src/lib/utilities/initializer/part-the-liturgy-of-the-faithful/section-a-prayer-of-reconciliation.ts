@@ -6,7 +6,6 @@ import {
 	setChildren
 } from '$lib/utilities/initializer/constructors';
 import { registerNode } from '$lib/utilities/initializer/registry';
-import { sectionAPrayerOfReconciliation } from '$lib/utilities/initializer/sections-the-liturgy-according-to-basil';
 import { emptyText } from '$lib/utilities/initializer/shared/texts-empty';
 
 export const paragraphInPrayerOfReconciliation = registerNode<Basenode>({
@@ -17,8 +16,6 @@ export const paragraphInPrayerOfReconciliation = registerNode<Basenode>({
 	valueType: ContentType.MultilingualText,
 	children: []
 });
-
-setChildren(sectionAPrayerOfReconciliation, [[paragraphInPrayerOfReconciliation]]);
 
 export const textGodTheGreatTheEternal = await makeMultilingualTextWithIdWithoutGreek(
 	'4F96A5C1-4C73-4A85-9B2B-9EB5EE784CF7',

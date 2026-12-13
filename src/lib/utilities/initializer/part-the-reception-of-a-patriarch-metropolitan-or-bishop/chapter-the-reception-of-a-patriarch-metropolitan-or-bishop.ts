@@ -6,29 +6,6 @@ import { registerNode } from '$lib/utilities/initializer/registry';
 import { sectionTheHymnBlessedAreYouIndeed } from '$lib/utilities/initializer/shared/section-the-hymn-blessed-are-you-indeed';
 import { sectionTheHymnChristHasAscended } from '$lib/utilities/initializer/shared/section-the-hymn-christ-has-ascended';
 
-export const textTheReceptionOfAPatriarchMetropolitanOrBishop = await makeMultilingualTextWithId(
-	'3584475F-391D-4E1E-9782-216AAB172CDA',
-	'5B2C231E-6432-40CE-8323-E9939AE3E933',
-	'Ἡ Ὑποδοχὴ Πατριάρχου, Μητροπολίτου ἢ Ἐπισκόπου',
-	'B7CB326E-EA15-4C48-93DC-34F114328B09',
-	'Ⲡⲓϣⲱⲡ ⲉ̀ⲣⲟϥ ⲛ̀ⲟⲩⲡⲁⲧⲣⲓⲁⲣⲭⲏⲥ ⲓⲉ ⲟⲩⲙⲏⲧⲣⲟⲡⲟⲗⲓⲧⲏⲥ ⲓⲉ ⲟⲩⲉ̀ⲡⲓⲥⲕⲟⲡⲟⲥ',
-	'2B1843E0-AFC4-48AB-9E86-F4D309BFBDF9',
-	'اِسْتِقْبَالُ بَطْرِيَرْكٍ أَوْ مُطْرَانٍ أَوْ أُسْقُفٍ',
-	'CCC4C56F-D15E-44A9-83E4-54BF1047389C',
-	'The Reception of a Patriarch, Metropolitan or Bishop',
-	'255C6742-5CC4-4365-AE59-8DFCCAB103DD',
-	'Der Empfang eines Patriarchen, Metropoliten oder Bischofs'
-);
-
-export const partTheReceptionOfAPatriarchMetropolitanOrBishop = registerNode<Basenode>({
-	id: 'F5A6BE5C-A420-4B8B-A601-C9040F169736',
-	users: [],
-	type: NodeType.Part,
-	value: textTheReceptionOfAPatriarchMetropolitanOrBishop.id,
-	valueType: ContentType.MultilingualText,
-	children: [[]]
-});
-
 export const textTheReceptionOfAPatriarchMetropolitanOrBishopChapter =
 	await makeMultilingualTextWithId(
 		'4EAF35E7-AE5A-4AAB-8B68-52CB7B505A63',
@@ -52,10 +29,6 @@ export const chapterTheReceptionOfAPatriarchMetropolitanOrBishop = registerNode<
 	valueType: ContentType.MultilingualText,
 	children: []
 });
-
-setChildren(partTheReceptionOfAPatriarchMetropolitanOrBishop, [
-	[chapterTheReceptionOfAPatriarchMetropolitanOrBishop]
-]);
 
 export const textTheHymnChristIsRisen = await makeMultilingualTextWithId(
 	'6A561924-5D81-4220-A611-F322C1D0A59C',

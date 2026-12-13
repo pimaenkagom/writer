@@ -2,6 +2,10 @@ import type { Basenode } from '$lib/models/basenode.model';
 import { ContentType } from '$lib/models/content-type.model';
 import { NodeType } from '$lib/models/node-type.model';
 import { makeMultilingualTextWithId, setChildren } from '$lib/utilities/initializer/constructors';
+import { partTheLiturgyOfTheFaithful } from '$lib/utilities/initializer/part-the-liturgy-of-the-faithful/part';
+import { partTheLiturgyOfTheWord } from '$lib/utilities/initializer/part-the-liturgy-of-the-word/part';
+import { partTheOfferingOfTheOblations } from '$lib/utilities/initializer/part-the-offering-of-the-oblations/part';
+import { partTheReceptionOfAPatriarchMetropolitanOrBishop } from '$lib/utilities/initializer/part-the-reception-of-a-patriarch-metropolitan-or-bishop/part';
 import { registerNode } from '$lib/utilities/initializer/registry';
 
 export const textTheLiturgicalLibraryOfTheCopticOrthodoxChurch = await makeMultilingualTextWithId(
@@ -123,4 +127,11 @@ export const bookTheLiturgyAccordingToCyril = registerNode<Basenode>({
 
 setChildren(collectionTheLiturgicalDay, [
 	[bookTheLiturgyAccordingToBasil, bookTheLiturgyAccordingToGregory, bookTheLiturgyAccordingToCyril]
+]);
+
+setChildren(bookTheLiturgyAccordingToBasil, [
+	[partTheReceptionOfAPatriarchMetropolitanOrBishop],
+	[partTheOfferingOfTheOblations],
+	[partTheLiturgyOfTheWord],
+	[partTheLiturgyOfTheFaithful]
 ]);

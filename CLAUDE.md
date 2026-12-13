@@ -18,9 +18,11 @@ Seed content lives under `src/lib/utilities/initializer/`. The pattern:
   from positional `(id, langId, value, ...)` tuples, and `registerNode<Basenode>({...})`
   wraps a `Basenode` literal. Both **auto-register** the object into
   `registry.ts`'s `pendingTexts` / `pendingNodes` arrays — you don't need to
-  wire anything into `initializer.ts` manually. `initializer.ts` simply
-  imports every seed file for its side effects and iterates the two pending
-  arrays, calling `createOrReplace` on each.
+  wire anything into `initializer.ts` manually. `initializer.ts` loads every
+  seed file automatically via `import.meta.glob` (so a new file needs no
+  registration anywhere) and iterates the two pending arrays, calling
+  `createOrReplace` on each. `initializer-loads-all.test.ts` checks that no
+  seed file is left out.
 - IDs are fixed, pre-generated UUIDv4s (uppercase), not runtime-generated —
   this keeps `createOrReplace` idempotent across app restarts. Generate new
   ones with `python -c "import uuid; print(str(uuid.uuid4()).upper())"`.
@@ -45,22 +47,26 @@ Seed content lives under `src/lib/utilities/initializer/`. The pattern:
   one place. Never assign `parent.children = ...` directly. Only the
   parent's file imports the child, never the other way round, so no circular
   imports and no literal UUIDs are needed.
-- When a **new top-level Part file** needs to become a sibling under a Book
-  that already has other Part-file siblings (e.g. `part-the-*.ts` files
-  under `bookTheLiturgyAccordingToBasil`), don't have the new Part file
-  append itself to the parent's `children` (e.g. via
-  `book.children = [...book.children, [newPart.id]]`). That relies on
-  `initializer.ts`'s import order, which gets silently reordered
-  alphabetically by the formatter/linter and will drop siblings whose
-  side-effect import now runs later. Instead, follow the pattern already
-  used for `part-the-reception-of-a-hierarch.ts`: the new Part file only
-  defines its own text/node (`users: []`, nothing else); the file
-  that "owns" the Book's `children` (currently
-  `sections-the-liturgy-according-to-basil.ts`) explicitly imports every
-  sibling Part's exported const and lists them all in one `setChildren` call.
-  This is order-independent because ES module imports guarantee the
-  imported module finishes evaluating first, regardless of
-  `initializer.ts`'s own import order.
+- **File layout: one folder per Part, one file per Chapter.** Every Part
+  has its own folder named after the Part's English title, e.g.
+  `part-the-liturgy-of-the-word/`. Inside it, `part.ts` defines the Part's
+  text and node and holds the single `setChildren(part…, [...])` that
+  imports and orders its chapters. Every Chapter lives in its own file
+  `chapter-<english-title-in-kebab-case>.ts` next to it (e.g.
+  `chapterTheReadingOfThePsalm` → `chapter-the-reading-of-the-psalm.ts`)
+  together with its sections and their texts. The occasion chapters live in
+  the `occasions/` subfolder of the Part they hang under
+  (`part-the-liturgy-of-the-word/occasions/`). A section with its own
+  paragraphs/clauses may get its own file next to its chapter (e.g.
+  `part-the-liturgy-of-the-faithful/section-a-prayer-of-reconciliation.ts`);
+  the chapter file imports it and calls `setChildren` on it. Anything used
+  by more than one chapter goes to `shared/` (see below). A new chapter is
+  a new file plus one entry in its Part's `setChildren` in `part.ts`.
+- **The order of the Parts in a Book** is set in `books.ts`, where the
+  Books are defined: it imports every Part's `part.ts` and lists them in one
+  `setChildren(book…, [...])` call. A new Part is a new folder with
+  `part.ts` plus one entry there; the Part never appends itself to the
+  Book's `children`.
 - **Never duplicate a repeating node or MultilingualText.** When content or
   structure (a node, a text, a whole subtree) recurs in more than one place
   in the tree, don't create a second copy of the object — reference the
