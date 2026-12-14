@@ -163,6 +163,12 @@ provide a text with no Greek original.
   (unlike German) and not systematically per word (unlike English title
   case). A word mid-sentence stays lowercase even if it's a proper name's
   epithet, e.g. `ⲡⲉϥⲕⲉϣⲫⲏⲣ ⲛ̀ⲗⲓⲧⲟⲩⲣⲅⲟⲥ`.
+- **Exception — names and God:** proper names (`Ⲡⲁⲩⲗⲟⲥ`, `Ⲓⲉⲣⲓⲭⲱ`,
+  `Ⲡⲁⲱ̀ⲛⲓ`) and the names and titles of God (`Ⲫ̀ⲛⲟⲩϯ`, `Ⲡ̀ϭⲟⲓⲥ`,
+  `Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ`) are always capitalized, in titles as well as in
+  running text (paragraphs, clauses), wherever they stand. Only the name
+  itself is capitalized, not an attribute that follows it (`ⲉⲑⲟⲩⲁⲃ`). An
+  attached grammatical prefix stays lowercase (`ⲙ̀Ⲡⲁⲱ̀ⲛⲓ`).
 - **Exception — quoted incipits:** when a title quotes the opening words of
   a hymn or response, introduce the quote with `ϫⲉ` and capitalize the
   first word of the quote, e.g. `Ⲡⲓϫⲱ ϫⲉ Ⲭ̀ⲣⲓⲥⲧⲟⲥ ⲁ̀ⲛⲉⲥⲧⲏ`,
