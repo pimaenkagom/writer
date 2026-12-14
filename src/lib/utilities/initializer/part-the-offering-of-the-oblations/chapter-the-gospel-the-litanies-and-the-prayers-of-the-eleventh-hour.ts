@@ -12,7 +12,7 @@ export const textTheGospelTheLitaniesAndThePrayersOfTheEleventhHour =
 		'4367FE07-D130-4C9F-AE17-6691484C8914',
 		'Ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛⲉⲙ ⲛⲓⲧⲱⲃϩ ⲛⲉⲙ ⲛⲓϣ̀ⲗⲏⲗ ⲛ̀ⲧⲉ Ϯⲁϫⲡ ⲙ̀ⲙⲁϩⲓ̅ⲁ̅',
 		'30EC407D-427F-4CF0-9CD7-ECC22E11613E',
-		'الْإِنْجِيلُ وَطَلَبَاتُ وَصَلَوَاتُ السَّاعَةِ الْحَادِيَةَ عَشَرَ',
+		'الْإِنْجِيلُ وَطِلْبَاتُ وَصَلَوَاتُ السَّاعَةِ الْحَادِيَةَ عَشْرَةَ',
 		'F2D1DB9A-B3ED-4904-A6D4-1E0D46370B65',
 		'The Gospel, the Litanies and the Prayers of the Eleventh Hour',
 		'6622043E-BECA-4437-A74C-49E5CA57676B',

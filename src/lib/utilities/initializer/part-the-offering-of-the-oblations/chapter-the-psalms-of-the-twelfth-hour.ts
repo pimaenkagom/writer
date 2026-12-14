@@ -11,7 +11,7 @@ export const textThePsalmsOfTheTwelfthHour = await makeMultilingualTextWithId(
 	'FF34B80F-E081-45DF-AAFC-E5D6DC2AEBBA',
 	'Ⲛⲓⲯⲁⲗⲙⲟⲥ ⲛ̀ⲧⲉ Ϯⲁϫⲡ ⲙ̀ⲙⲁϩⲓ̅ⲃ̅',
 	'84CA3AA1-CC2D-49C4-A7DF-8349F2F6E435',
-	'مَزَامِيرُ السَّاعَةِ الثَّانِيَةَ عَشَرَ',
+	'مَزَامِيرُ السَّاعَةِ الثَّانِيَةَ عَشْرَةَ',
 	'FD99CB2D-A705-4961-BF26-B0BBE7DD6129',
 	'The Psalms of the Twelfth Hour',
 	'41180334-15C9-4F06-BD42-52FE63C08FE6',

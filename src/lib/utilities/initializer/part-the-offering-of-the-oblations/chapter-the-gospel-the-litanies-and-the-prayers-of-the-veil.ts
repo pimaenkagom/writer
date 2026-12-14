@@ -11,7 +11,7 @@ export const textTheGospelTheLitaniesAndThePrayersOfTheVeil = await makeMultilin
 	'3EEC1933-1BA0-4894-BD99-E4528E7445DE',
 	'Ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛⲉⲙ ⲛⲓⲧⲱⲃϩ ⲛⲉⲙ ⲛⲓϣ̀ⲗⲏⲗ ⲛ̀ⲧⲉ ⲡⲓⲕⲁⲧⲁⲡⲉⲧⲁⲥⲙⲁ',
 	'EDF54F95-E671-4F44-BF70-061A06B7EE85',
-	'الْإِنْجِيلُ وَطَلَبَاتُ وَصَلَوَاتُ السِّتَارِ',
+	'الْإِنْجِيلُ وَطِلْبَاتُ وَصَلَوَاتُ السِّتَارِ',
 	'BFFCF48B-9CC2-4BF0-9CC8-279FF681A972',
 	'The Gospel, the Litanies and the Prayers of the Veil',
 	'22395B84-7CC1-4562-9907-2C2DBFE1AFB4',

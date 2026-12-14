@@ -11,7 +11,7 @@ export const textTheGospelTheLitaniesAndThePrayersOfTheSixthHour = await makeMul
 	'77D98D2E-A04F-4EFF-B6A9-EB20F4279B46',
 	'Ⲡⲓⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲛⲉⲙ ⲛⲓⲧⲱⲃϩ ⲛⲉⲙ ⲛⲓϣ̀ⲗⲏⲗ ⲛ̀ⲧⲉ Ϯⲁϫⲡ ⲙ̀ⲙⲁϩⲋ̅',
 	'446F60F2-F9E9-4B83-BEB8-5E2FE898AB88',
-	'الْإِنْجِيلُ وَطَلَبَاتُ وَصَلَوَاتُ السَّاعَةِ السَّادِسَةِ',
+	'الْإِنْجِيلُ وَطِلْبَاتُ وَصَلَوَاتُ السَّاعَةِ السَّادِسَةِ',
 	'783CDF72-01C2-4D82-9960-5D49434B6F0A',
 	'The Gospel, the Litanies and the Prayers of the Sixth Hour',
 	'0CF83214-EB82-4CC4-890B-37D29D62347B',
