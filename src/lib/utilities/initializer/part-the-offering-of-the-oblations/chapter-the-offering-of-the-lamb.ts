@@ -243,7 +243,7 @@ export const textThePsalmDuringTheProcessionOfTheLambOnTheWeekdaysOfTheFastOfJon
 		'07A2506A-340C-49FA-AD58-3B4268B315C5',
 		'The Psalm during the Procession of the Lamb on the Weekdays of the Fast of Jonah and the Great Fast',
 		'556D04BF-E48D-47D8-8E1C-758E783F3FCD',
-		'Der Psalm während des Lammumgangs an den Werktagen des Jona- und großen Fastens'
+		'Der Psalm während des Lammumgangs an den Werktagen des Jona- und Großen Fastens'
 	);
 
 textThePsalmDuringTheProcessionOfTheLambOnTheWeekdaysOfTheFastOfJonahAndTheGreatFast.texts.ancient_greek.status =
@@ -283,7 +283,7 @@ export const textAnotherPsalmDuringTheProcessionOfTheLambOnTheWeekdaysOfTheFastO
 		'B2F5A99E-51A0-4A27-8DD3-45230D03BBC9',
 		'Another Psalm during the Procession of the Lamb on the Weekdays of the Fast of Jonah and the Great Fast',
 		'254ADBC0-453F-4706-9332-357266AEEA33',
-		'Ein anderer Psalm während des Lammumgangs an den Werktagen des Jona- und großen Fastens'
+		'Ein anderer Psalm während des Lammumgangs an den Werktagen des Jona- und Großen Fastens'
 	);
 
 textAnotherPsalmDuringTheProcessionOfTheLambOnTheWeekdaysOfTheFastOfJonahAndTheGreatFast.texts.ancient_greek.status =

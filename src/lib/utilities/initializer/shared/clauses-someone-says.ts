@@ -265,7 +265,7 @@ export const clauseThePeopleSay = makeClause(
 export const textTheAbbotSays = await makeMultilingualTextWithId(
 	'8AB8BE81-1521-4B4C-B5AA-79BC40DA9EAE',
 	'4C08C42F-9CFA-43A3-B21E-DE124F52904F',
-	'Ὁ ἡγούμενος τῆς μονῆς λέγει· ',
+	'Ὁ ἡγούμενος τῆς μονῆς λέγει·',
 	'648A97FC-4257-4C8E-A41C-E857CCC94EC4',
 	'Ⲡⲓϩⲏⲅⲟⲩⲙⲉⲛⲟⲥ ⲛ̀ⲧⲉ ⲡⲓⲙⲟⲛⲁⲥⲧⲏⲣⲓⲟⲛ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ ϫⲉ',
 	'D64E56CC-F302-4E4E-A1D2-E49C984F1A29',
@@ -284,7 +284,7 @@ export const clauseTheAbbotSays = makeClause(
 export const textTheMonkToBeSays = await makeMultilingualTextWithId(
 	'87A153A8-E07A-49D4-A993-504A65CA9BCD',
 	'6324FFCD-3C9A-46AF-9A4E-76A020D0B3EA',
-	'Ὁ μέλλων μοναχὸς λέγει· ',
+	'Ὁ μέλλων μοναχὸς λέγει·',
 	'FA26CF22-1AD2-4B36-BFFD-37FBBFFF66C8',
 	'Ⲡⲓⲥⲟⲛ ⲉⲧⲉⲣⲁⲓⲧⲓⲛ ⲉⲣⲙⲟⲛⲁⲭⲟⲥ ⲉϥϫⲱ ⲙ̀ⲙⲟⲥ ϫⲉ',
 	'B6DF21D9-B039-4C1F-ABA5-8FB0B2F05B91',

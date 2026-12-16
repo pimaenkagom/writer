@@ -81,7 +81,7 @@ export const textTheHymnHowBeautifulThatYouHaveComeToday = await makeMultilingua
 	'A75FF9C6-44D2-4D11-8AC8-02A1DEC7E52F',
 	'Ὡς Ὡραῖον ὅτι Ἦλθες Σήμερον',
 	'E8F3FEB9-26CE-458F-9FC3-D81F78658CF9',
-	'Ⲡⲓϫⲱ ϫⲉ Ⲕⲁⲗⲱⲥ ⲁⲕⲓ̀ ϣⲁⲣⲟⲛ ⲛ̀ⲫⲟⲟⲩ',
+	'Ⲡⲓϫⲱ ϫⲉ Ⲕⲁⲗⲱⲥ ⲁⲕⲓ̀ ϣⲁⲣⲟⲛ ⲙ̀ⲫⲟⲟⲩ',
 	'7BE7CA96-35A2-4805-862D-9C1C1066C52C',
 	'اللَّحْنُ مَا أَجْمَلَ أَنْ أَتَيْتَ الْيَوْمَ',
 	'C5AAF25F-0BBE-49CE-96D7-BC4D241A6C3D',

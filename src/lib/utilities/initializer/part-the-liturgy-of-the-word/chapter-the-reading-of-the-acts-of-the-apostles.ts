@@ -40,7 +40,7 @@ export const textTheResponseOfThePeopleBlessedAreYouIndeed =
 		'2F95C876-D2AA-4DED-83F1-B8D8E1B0E5C5',
 		'مَرَدُّ الشَّعْبِ مُبَارَكٌ أَنْتَ بِالْحَقِيقَةِ',
 		'D143255C-9827-4FF0-BE4A-D0E6A4030693',
-		'The Response of the People Blessed Are You indeed',
+		'The Response of the People Blessed Are You Indeed',
 		'E24FFF9A-DDE2-493A-B8AD-C609B626FE44',
 		'Die Erwiderung des Volkes Wahrlich gesegnet bist du'
 	);

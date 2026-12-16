@@ -17,7 +17,7 @@ export const textTheLiturgicalLibraryOfTheCopticOrthodoxChurch = await makeMulti
 	'46D7A1B7-FB5C-4F97-9AC7-0AA814ABAEFB',
 	'اَلْمَكْتَبَةُ اللِّيتُورْجِيَّةُ لِلْكَنِيسَةِ الْقِبْطِيَّةِ الْأُرْثُوذُكْسِيَّةِ',
 	'72FF7262-41FE-46D7-81CE-C61A3B24DA2D',
-	'The liturgical library of the Coptic Orthodox Church',
+	'The Liturgical Library of the Coptic Orthodox Church',
 	'210B99A8-55DB-48A9-9012-E9F2C82852C6',
 	'Die liturgische Bücherei der koptisch-orthodoxen Kirche'
 );

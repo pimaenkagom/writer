@@ -143,6 +143,10 @@ provide a text with no Greek original.
   over the other.
 - **No Oxford/serial comma** in English titles listing three or more items
   (e.g. "Patriarch, Metropolitan or Bishop", not "..., or Bishop").
+- **German "Heilige/Heiliger" before a saint's name is capitalized**, as a
+  title like "der Erzengel Michael" or "der Märtyrer Georg" (e.g. "Die
+  Fürbitten der Heiligen Maria"). This is the user's deliberate choice; don't
+  flag it as a spelling mistake.
 
 ## Coptic (Bohairic) orthography
 
@@ -167,8 +171,11 @@ provide a text with no Greek original.
   `Ⲡⲁⲱ̀ⲛⲓ`) and the names and titles of God (`Ⲫ̀ⲛⲟⲩϯ`, `Ⲡ̀ϭⲟⲓⲥ`,
   `Ⲡⲓⲡ̀ⲛⲉⲩⲙⲁ ⲉⲑⲟⲩⲁⲃ`) are always capitalized, in titles as well as in
   running text (paragraphs, clauses), wherever they stand. Only the name
-  itself is capitalized, not an attribute that follows it (`ⲉⲑⲟⲩⲁⲃ`). An
-  attached grammatical prefix stays lowercase (`ⲙ̀Ⲡⲁⲱ̀ⲛⲓ`).
+  itself is capitalized, not an attribute that follows it (`ⲉⲑⲟⲩⲁⲃ`). When
+  the name carries a definite article, the article is capitalized and the
+  rest stays lowercase (`Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ`, `Ϯⲅⲁⲗⲓⲗⲉⲁ`, not `ϯⲄⲁⲗⲓⲗⲉⲁ`). Any other
+  attached prefix (preposition, genitive or object particle) stays lowercase
+  (`ⲙ̀Ⲡⲁⲱ̀ⲛⲓ`, `ⲉ̀Ⲭⲏⲙⲓ`).
 - **Exception — quoted incipits:** when a title quotes the opening words of
   a hymn or response, introduce the quote with `ϫⲉ` and capitalize the
   first word of the quote, e.g. `Ⲡⲓϫⲱ ϫⲉ Ⲭ̀ⲣⲓⲥⲧⲟⲥ ⲁ̀ⲛⲉⲥⲧⲏ`,
@@ -305,3 +312,9 @@ working on the affected sections, and remove an item once it is resolved.
    script follow the same jenkim rules as Coptic (e.g. `Ⲭ̀ⲣⲓⲥⲧⲟⲥ ⲁ̀ⲛⲉⲥⲧⲏ`,
    `Ⲏ̀ ⲅⲉⲛⲛⲏⲥⲓⲥ ⲥⲟⲩ Ⲭ̀ⲣⲓⲥⲧⲉ ⲟ̀ Ⲑⲉⲟⲥ ⲏ̀ⲙⲱⲛ`). The user wants to reconsider
    whether Greek sentences should be treated differently after all.
+4. **"Egypt" or "the land of Egypt":** in the titles for the Entry of Christ
+   into Egypt (chapter and Paralex in `occasion-the-entry-of-christ-into-egypt.ts`)
+   only the Arabic says "the land of Egypt" (`أَرْضَ مِصْرَ`); the other four
+   languages just say "Egypt". The user wants to decide whether to switch all
+   languages to "the land of Egypt" (Coptic `ⲧ̀ⲭⲱⲣⲁ ⲛ̀Ⲭⲏⲙⲓ`, as in the hymn
+   `Ⲫ̀ⲛⲟⲩϯ ⲫⲏⲉ̀ⲧⲟⲩϯⲱⲟⲩ ⲛⲁϥ`).

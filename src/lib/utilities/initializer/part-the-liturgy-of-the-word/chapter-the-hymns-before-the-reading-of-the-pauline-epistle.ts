@@ -111,7 +111,7 @@ export const textTheHymnOfTheCenserOnTheWeekdaysOfTheFastOfJonahAndTheGreatFast 
 		'0EA25250-A608-45F5-8168-502D534D8498',
 		'The Hymn of the Censer on the Weekdays of the Fast of Jonah and the Great Fast',
 		'5DE6F903-68C1-4AB9-8F04-794AA97ABBCE',
-		'Das Lied des Weihrauchfasses an den Werktagen des Jona- und großen Fastens'
+		'Das Lied des Weihrauchfasses an den Werktagen des Jona- und Großen Fastens'
 	);
 
 textTheHymnOfTheCenserOnTheWeekdaysOfTheFastOfJonahAndTheGreatFast.texts.ancient_greek.status =

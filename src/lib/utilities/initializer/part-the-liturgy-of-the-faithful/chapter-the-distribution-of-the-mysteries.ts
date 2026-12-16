@@ -240,7 +240,7 @@ export const sectionTheCleaningOfTheHolyVessels = registerNode<Basenode>({
 	children: []
 });
 
-export const textThePsalm150ForTheOrdinaryDays = await makeMultilingualTextWithId(
+export const textPsalm150ForTheOrdinaryDays = await makeMultilingualTextWithId(
 	'2FF519C4-DE64-4051-A362-CE195DC9E06D',
 	'0381F9E3-BE60-47FE-85E2-0AA5B10F1948',
 	'Ὁ Ψαλμὸς ΡΝʹ διὰ τὰς κοινὰς ἡμέρας',
@@ -249,16 +249,16 @@ export const textThePsalm150ForTheOrdinaryDays = await makeMultilingualTextWithI
 	'C981DD22-7EEA-4288-8AF0-30C07D323E43',
 	'الْمَزْمُورُ ١٥٠ لِلْأَيَّامِ السَّنَوِيَّةِ',
 	'4EB6F466-BC53-4D21-A7DC-DBB5A9F5A536',
-	'The Psalm 150 for the Ordinary Days',
+	'Psalm 150 for the Ordinary Days',
 	'8B02DE57-813C-48C1-8829-86EF4A78272D',
 	'Der Psalm 150 an gewöhnlichen Tagen'
 );
 
-export const sectionThePsalm150ForTheOrdinaryDays = registerNode<Basenode>({
+export const sectionPsalm150ForTheOrdinaryDays = registerNode<Basenode>({
 	id: '94144328-B7A6-41DB-8C51-421A1B83228D',
 	users: [],
 	type: NodeType.Section,
-	value: textThePsalm150ForTheOrdinaryDays.id,
+	value: textPsalm150ForTheOrdinaryDays.id,
 	valueType: ContentType.MultilingualText,
 	children: []
 });
@@ -270,7 +270,7 @@ export const textTheHymnTheBreadOfLife = await makeMultilingualTextWithIdWithout
 	'8016C022-A954-49B7-9CD7-6F04341DFBD7',
 	'اللَّحْنُ خُبْزُ الْحَيَاةِ',
 	'89AC8BDB-03E8-4869-B0D9-C8FAF12B69E7',
-	'The Hymn "The Bread of Life"',
+	'The Hymn The Bread of Life',
 	'033182C8-B46F-4C92-87C3-73A27658BC0F',
 	'Das Lied Das Brot des Lebens'
 );
@@ -292,7 +292,7 @@ export const textTheHymnBlessedBeTheFatherAndTheSonAndTheHolySpirit =
 		'1775D468-F978-478B-8B8C-4F37DAD2DC9F',
 		'اللَّحْنُ مُبَارَكٌ الآبُ وَالاِبْنُ وَالرُّوحُ الْقُدُسُ',
 		'419319F5-615C-4357-989E-650BF5A94199',
-		'The Hymn "Blessed Be the Father and the Son and the Holy Spirit"',
+		'The Hymn Blessed Be the Father and the Son and the Holy Spirit',
 		'827370DB-CC97-46E4-B885-3A82185FD9A8',
 		'Das Lied Gesegnet sei der Vater und der Sohn und der Heilige Geist'
 	);
@@ -313,7 +313,7 @@ export const textTheHymnMyStrengthAndMyPraise = await makeMultilingualTextWithId
 	'49DCA9F1-0707-45FF-B0E0-68D58A265D0F',
 	'التَّرْتِيلَةُ قُوَّتِي وَتَسْبِحَتِي',
 	'08269A0C-3F06-45CD-A55E-8DCB1B6E4F46',
-	'The Hymn "My Strength and My Praise"',
+	'The Hymn My Strength and My Praise',
 	'2D8E091C-77C5-4281-9CB8-D35DEA73D8F8',
 	'Das Lied Meine Stärke und mein Lied'
 );
@@ -654,7 +654,7 @@ setChildren(chapterTheDistributionOfTheMysteries, [
 		sectionAThirdPrayerAfterReceivingTheBodyAndTheBlood
 	],
 	[sectionTheCleaningOfTheHolyVessels],
-	[sectionThePsalm150ForTheOrdinaryDays],
+	[sectionPsalm150ForTheOrdinaryDays],
 	[sectionTheHymnBlessedAreYouIndeed],
 	[sectionTheHymnTheBreadOfLife],
 	[sectionTheHymnBlessedBeTheFatherAndTheSonAndTheHolySpirit],

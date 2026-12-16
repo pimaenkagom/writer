@@ -156,7 +156,7 @@ export const textTheCommemorationOfADepartedPatriarchMetropolitanOrBishop =
 		'F148F7DA-CEA1-4311-9EB9-797FC5C40EE7',
 		'تَذْكَارُ بَطْرِيَرْكٍ أَوْ مُطْرَانٍ أَوْ أُسْقُفٍ مُتَنَيِّحٍ',
 		'F3A87CA9-5A42-4D39-9067-D46432F91DA3',
-		'The Commemoration of a Departed Patriarch, Metropolitan, or Bishop',
+		'The Commemoration of a Departed Patriarch, Metropolitan or Bishop',
 		'9762B498-428B-4B0A-BB6A-B9193F4D5440',
 		'Das Gedächtnis eines entschlafenen Patriarchen, Metropoliten oder Bischofs'
 	);

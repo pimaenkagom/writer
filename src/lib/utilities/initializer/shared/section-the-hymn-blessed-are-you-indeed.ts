@@ -11,7 +11,7 @@ export const textTheHymnBlessedAreYouIndeed = await makeMultilingualTextWithIdWi
 	'1FA3DDC8-BBE8-49C2-81CF-5AC82EFC52DD',
 	'اللَّحْنُ مُبَارَكٌ أَنْتَ بِالْحَقِيقَةِ',
 	'828F2C07-E798-458A-B60C-A47F3170E947',
-	'The Hymn Blessed are You indeed',
+	'The Hymn Blessed Are You Indeed',
 	'9E819EBC-1B6F-4B62-AAAB-8F3F8BEEDCD4',
 	'Das Lied Wahrlich gesegnet bist du'
 );
