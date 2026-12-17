@@ -1,8 +1,9 @@
 import type { Basenode } from '$lib/models/basenode.model';
 import { ContentType } from '$lib/models/content-type.model';
 import { NodeType } from '$lib/models/node-type.model';
-import { makeMultilingualTextWithId } from '$lib/utilities/initializer/constructors';
+import { makeMultilingualTextWithId, setChildren } from '$lib/utilities/initializer/constructors';
 import { registerNode } from '$lib/utilities/initializer/registry';
+import { sectionTheHymnBlessedIsHeWhoComesInTheNameOfTheLord } from '$lib/utilities/initializer/shared/section-the-hymn-blessed-is-he-who-comes-in-the-name-of-the-lord';
 
 export const textTheHymnsForTheEntryOfChristIntoJerusalemBeforeTheReadingOfThePsalmAndTheGospel =
 	await makeMultilingualTextWithId(
@@ -39,3 +40,42 @@ export const chapterTheHymnsForTheEntryOfChristIntoJerusalemBeforeTheReadingOfTh
 		valueType: ContentType.MultilingualText,
 		children: []
 	});
+
+export const textTheParalexForTheEntryOfChristIntoJerusalem = await makeMultilingualTextWithId(
+	'EDA173D5-9137-415C-9DCA-C350C7749814',
+	'18D933C3-36D4-4943-842D-32770401EFAC',
+	'Ἡ Παράλεξις διὰ τὴν Εἴσοδον τοῦ Χριστοῦ εἰς Ἱεροσόλυμα',
+	'99241132-0917-48C0-8D51-20792413D56B',
+	'Ϯⲡⲁⲣⲁⲗⲉⲝⲓⲥ ⲉⲑⲃⲉ ⲡⲓⲓ̀ ⲉ̀ϧⲟⲩⲛ ⲛ̀ⲧⲉ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ ⲉ̀Ⲓⲉⲣⲟⲩⲥⲁⲗⲏⲙ',
+	'C0C8A907-05F5-49F8-B3EB-E2824A42D59F',
+	'الْبَرْلُكْسُ لِدُخُولِ الْمَسِيحِ أُورُشَلِيمَ',
+	'4834BB10-A1B1-40FB-9C58-B9762F1EAC0C',
+	'The Paralex for the Entry of Christ into Jerusalem',
+	'D99CA4CE-C427-43EB-958E-9D0FD7D9ACFC',
+	'Der Paralex für den Einzug Christi in Jerusalem'
+);
+
+textTheParalexForTheEntryOfChristIntoJerusalem.texts.ancient_greek.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheEntryOfChristIntoJerusalem.texts.coptic.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheEntryOfChristIntoJerusalem.texts.arabic.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheEntryOfChristIntoJerusalem.texts.english.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheEntryOfChristIntoJerusalem.texts.german.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+
+export const sectionTheParalexForTheEntryOfChristIntoJerusalem = registerNode<Basenode>({
+	id: '97A92B5C-8E4D-4D87-B003-E626A30558DC',
+	users: [],
+	type: NodeType.Section,
+	value: textTheParalexForTheEntryOfChristIntoJerusalem.id,
+	valueType: ContentType.MultilingualText,
+	children: []
+});
+
+setChildren(chapterTheHymnsForTheEntryOfChristIntoJerusalemBeforeTheReadingOfThePsalmAndTheGospel, [
+	[sectionTheHymnBlessedIsHeWhoComesInTheNameOfTheLord],
+	[sectionTheParalexForTheEntryOfChristIntoJerusalem]
+]);
