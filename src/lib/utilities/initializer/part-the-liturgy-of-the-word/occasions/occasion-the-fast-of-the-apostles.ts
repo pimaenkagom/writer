@@ -56,6 +56,11 @@ export const textTheHymnTheMenAboardTheShips = await makeMultilingualTextWithIdW
 	'Das Lied Ihr Männer, die ihr die Schiffe besteigt'
 );
 
+textTheHymnTheMenAboardTheShips.texts.coptic.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheHymnTheMenAboardTheShips.texts.arabic.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheHymnTheMenAboardTheShips.texts.english.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheHymnTheMenAboardTheShips.texts.german.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+
 export const sectionTheHymnTheMenAboardTheShips = registerNode<Basenode>({
 	id: 'BBFFACD0-0239-463A-ADA1-488B4055708B',
 	users: [],
@@ -76,6 +81,11 @@ export const textTheHymnButYouWhoStoodWithMe = await makeMultilingualTextWithIdW
 	'BA56CB03-4050-44F9-AB2E-5663F6A9ED12',
 	'Das Lied Ihr aber habt bei mir ausgeharrt'
 );
+
+textTheHymnButYouWhoStoodWithMe.texts.coptic.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheHymnButYouWhoStoodWithMe.texts.arabic.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheHymnButYouWhoStoodWithMe.texts.english.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheHymnButYouWhoStoodWithMe.texts.german.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
 
 export const sectionTheHymnButYouWhoStoodWithMe = registerNode<Basenode>({
 	id: '3BF9D8F8-0E03-468F-B27F-85098870145F',
