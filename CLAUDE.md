@@ -148,6 +148,28 @@ provide a text with no Greek original.
   Fürbitten der Heiligen Maria"). This is the user's deliberate choice; don't
   flag it as a spelling mistake.
 
+## German Bible quotations
+
+When a German text or title quotes or closely follows a Bible verse, use
+these translations:
+
+- **New Testament:** always the **Einheitsübersetzung, second edition
+  (revised version of 2016)**.
+- **Old Testament:** for now the **Septuaginta Deutsch**, following the
+  Greek Old Testament the Coptic texts are based on (Psalm numbering as in
+  the Septuagint). Whether to switch to the Einheitsübersetzung 2016 is
+  still open (see open decisions).
+- Quote verse references in full, without abbreviations (e.g. "Matthäus
+  4,19", "Psalm 88,8"). If the exact wording of the edition can't be
+  checked, say so instead of presenting a quote from memory as verbatim.
+- **Checking the wording:** the Einheitsübersetzung 2016 can be checked on
+  BibleServer, URL pattern `https://www.bibleserver.com/EU/<Book><chapter>%2C<verse>`
+  (e.g. `https://www.bibleserver.com/EU/Matth%C3%A4us4%2C19`, verse ranges as
+  `Lukas22%2C28-29`). BibleServer does not offer the Septuaginta Deutsch.
+  Mind the numbering: the Einheitsübersetzung counts Psalms (and some verses)
+  after the Hebrew text, so Septuagint Psalm 88 is Einheitsübersetzung
+  Psalm 89.
+
 ## Coptic (Bohairic) orthography
 
 - **Vocabulary source:** the vocabulary of the **Bohairic Bible** and the
@@ -318,3 +340,6 @@ working on the affected sections, and remove an item once it is resolved.
    languages just say "Egypt". The user wants to decide whether to switch all
    languages to "the land of Egypt" (Coptic `ⲧ̀ⲭⲱⲣⲁ ⲛ̀Ⲭⲏⲙⲓ`, as in the hymn
    `Ⲫ̀ⲛⲟⲩϯ ⲫⲏⲉ̀ⲧⲟⲩϯⲱⲟⲩ ⲛⲁϥ`).
+5. **German Old Testament quotations:** currently the Septuaginta Deutsch
+   (see "German Bible quotations"); the user hasn't finally decided between
+   it and the Einheitsübersetzung 2016.
