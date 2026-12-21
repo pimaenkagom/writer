@@ -1,7 +1,7 @@
 import type { Basenode } from '$lib/models/basenode.model';
 import { ContentType } from '$lib/models/content-type.model';
 import { NodeType } from '$lib/models/node-type.model';
-import { makeMultilingualTextWithId } from '$lib/utilities/initializer/constructors';
+import { makeMultilingualTextWithId, setChildren } from '$lib/utilities/initializer/constructors';
 import { registerNode } from '$lib/utilities/initializer/registry';
 
 export const textTheHymnsOnTheOrdinaryDaysBeforeTheReadingOfThePsalmAndTheGospel =
@@ -28,3 +28,37 @@ export const chapterTheHymnsOnTheOrdinaryDaysBeforeTheReadingOfThePsalmAndTheGos
 		valueType: ContentType.MultilingualText,
 		children: []
 	});
+
+export const textTheParalexForTheOrdinaryDays = await makeMultilingualTextWithId(
+	'03327214-00DF-48B7-A2BF-CCE79E211CDD',
+	'D73BC9A7-F843-4F85-891D-86A56875BE7F',
+	'Ἡ Παράλεξις κατὰ τὰς κοινὰς ἡμέρας',
+	'2474C2DB-20E7-4336-B523-07884AECA735',
+	'Ϯⲡⲁⲣⲁⲗⲉⲝⲓⲥ ⲛ̀ⲧⲉ ⲛⲓⲉϩⲟⲟⲩ ⲛ̀ⲁⲧϣⲁⲓ',
+	'D903EF2A-98EE-4B45-84F9-A21132B71E6F',
+	'الْبَرْلُكْسُ لِلْأَيَّامِ السَّنَوِيَّةِ',
+	'29AAAC04-0C1C-4195-9E61-F43AF9983015',
+	'The Paralex for the Ordinary Days',
+	'CFEE6BA8-96C7-4BE4-8732-2E3C4F5E7BAB',
+	'Der Paralex an gewöhnlichen Tagen'
+);
+
+textTheParalexForTheOrdinaryDays.texts.ancient_greek.status =
+	'4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheOrdinaryDays.texts.coptic.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheOrdinaryDays.texts.arabic.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheOrdinaryDays.texts.english.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheParalexForTheOrdinaryDays.texts.german.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+
+export const sectionTheParalexForTheOrdinaryDays = registerNode<Basenode>({
+	id: 'EC57554D-B853-4FE7-B6EC-02927066395B',
+	users: [],
+	type: NodeType.Section,
+	value: textTheParalexForTheOrdinaryDays.id,
+	valueType: ContentType.MultilingualText,
+	children: []
+});
+
+setChildren(chapterTheHymnsOnTheOrdinaryDaysBeforeTheReadingOfThePsalmAndTheGospel, [
+	[sectionTheParalexForTheOrdinaryDays]
+]);

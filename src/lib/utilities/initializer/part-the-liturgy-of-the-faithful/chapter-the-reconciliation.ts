@@ -200,7 +200,7 @@ export const textTheIntercessionsOfSaintMary = await makeMultilingualTextWithId(
 	'AA207625-5EC2-4CEE-9B11-07FFC18A3268',
 	'Αἱ Πρεσβεῖαι τῆς Ἁγίας Μαρίας',
 	'1ACC46E1-4112-4D9F-A077-81F7C59C410F',
-	'Ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ϯⲁⲅⲓⲁ Ⲙⲁⲣⲓⲁ',
+	'Ⲛⲓⲡ̀ⲣⲉⲥⲃⲓⲁ ⲛ̀ⲧⲉ ϯⲁ̀ⲅⲓⲁ Ⲙⲁⲣⲓⲁ',
 	'A1300047-6A5B-4978-AA4A-BB14627AFAA5',
 	'شَفَاعَاتُ الْقِدِّيسَةِ مَرْيَمَ',
 	'B108CCB4-DB07-489B-9B71-F68AC69012C2',
