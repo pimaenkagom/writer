@@ -40,5 +40,3 @@ export const chapterTheHymnsForThePresentationOfChristInTheTempleBeforeTheReadin
 		valueType: ContentType.MultilingualText,
 		children: []
 	});
-
-// TODO Check in book from here
