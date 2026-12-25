@@ -318,6 +318,18 @@ these translations:
   scan it for spelling and grammar mistakes and point them out. Don't silently
   correct them or silently carry them through. Correct and mention obvious
   typos; otherwise ask whether to correct or keep the text as given.
+- **Vocative "O"/"o" only when the original has it.** In German and English
+  (titles and translations) write "O"/"o" before an address only when the
+  Greek (`ὦ`) or Coptic (`ⲱ̀`) text has it too, e.g. `Ⲧⲉⲛⲟⲩⲱϣⲧ ⲙ̀ⲙⲟⲕ ⲱ̀ Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ`
+  → "Wir beten dich an, o Christus". A bare vocative (`Χριστὲ Σωτήρ`) or an
+  Arabic `يا`/`أيها` alone is not a reason to add it. The Greek article `ὁ`
+  is not the particle `ὦ`, not even when article + nominative is used as an
+  address (`ὁ θεός μου`, Mark 15:34): no "O" for it.
+- **Warn about filler words.** When translating, point out words that appear
+  in a translation (English, Arabic, German draft) but not in the Greek or
+  Coptic original, especially ones that only came in through the Arabic
+  version (e.g. `أن` at the start of a sentence, `أيها`). Don't carry them
+  over silently.
 
 ## Open decisions
 
@@ -343,3 +355,11 @@ working on the affected sections, and remove an item once it is resolved.
 5. **German Old Testament quotations:** currently the Septuaginta Deutsch
    (see "German Bible quotations"); the user hasn't finally decided between
    it and the Einheitsübersetzung 2016.
+6. **Merging the conclusions of the processions:** each procession
+   (`sectionTheProcessionFor…`) currently has its own "The Conclusion of the
+   Procession for …" and "The Concluding Hymn of the Procession for …"
+   sections (so far in `occasion-the-ascension-of-christ.ts` and
+   `occasion-the-resurrection-of-christ.ts`). Once all processions are
+   implemented including their texts, compare the conclusions; if they are
+   always the same, merge them into shared sections in `shared/`. Can only be
+   decided at the end, so don't merge them before.
