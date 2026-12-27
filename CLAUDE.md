@@ -325,6 +325,10 @@ these translations:
   Arabic `يا`/`أيها` alone is not a reason to add it. The Greek article `ὁ`
   is not the particle `ὦ`, not even when article + nominative is used as an
   address (`ὁ θεός μου`, Mark 15:34): no "O" for it.
+- **German first-person plural imperative.** For a call to "us" (Coptic
+  `ⲙⲁⲣⲉⲛ…`, Greek subjunctive `ὑμνήσωμεν`, English "Let us …") use the German
+  inverted form verb + "wir" ("Besingen wir Christus, unseren Gott"), not
+  "Lasst uns …".
 - **Warn about filler words.** When translating, point out words that appear
   in a translation (English, Arabic, German draft) but not in the Greek or
   Coptic original, especially ones that only came in through the Arabic

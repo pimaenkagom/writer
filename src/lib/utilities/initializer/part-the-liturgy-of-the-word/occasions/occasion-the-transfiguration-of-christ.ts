@@ -1,7 +1,11 @@
 import type { Basenode } from '$lib/models/basenode.model';
 import { ContentType } from '$lib/models/content-type.model';
 import { NodeType } from '$lib/models/node-type.model';
-import { makeMultilingualTextWithId } from '$lib/utilities/initializer/constructors';
+import {
+	makeMultilingualTextWithId,
+	makeMultilingualTextWithIdWithoutGreek,
+	setChildren
+} from '$lib/utilities/initializer/constructors';
 import { registerNode } from '$lib/utilities/initializer/registry';
 
 export const textTheHymnsForTheTransfigurationOfChristBeforeTheReadingOfThePsalmAndTheGospel =
@@ -39,3 +43,31 @@ export const chapterTheHymnsForTheTransfigurationOfChristBeforeTheReadingOfThePs
 		valueType: ContentType.MultilingualText,
 		children: []
 	});
+
+export const textTheHymnLetUsPraiseChristOurGod = await makeMultilingualTextWithIdWithoutGreek(
+	'0603C307-A80F-4900-B2EA-49A453B99095',
+	'FAFB0A7E-96CE-4F1B-971A-5F6F73449BCD',
+	'Ⲡⲓϫⲱ ϫⲉ Ⲙⲁⲣⲉⲛϩⲱⲥ ⲉ̀Ⲡⲓⲭ̀ⲣⲓⲥⲧⲟⲥ Ⲡⲉⲛⲛⲟⲩϯ',
+	'9EDE8ADB-7EE5-4203-A719-EDEE51BB2D3C',
+	'اللَّحْنُ فَلْنُسَبِّحِ الْمَسِيحَ إِلَهَنَا',
+	'434AE642-80F7-4ED3-9B21-468E959EBD46',
+	'The Hymn Let Us Praise Christ, Our God',
+	'2FF84526-D600-4FA8-A8F4-6916931F4CF4',
+	'Das Lied Preisen wir Christus, unseren Gott'
+);
+
+textTheHymnLetUsPraiseChristOurGod.texts.english.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+textTheHymnLetUsPraiseChristOurGod.texts.german.status = '4ACF926E-370D-4D90-B642-530FA1A81E24';
+
+export const sectionTheHymnLetUsPraiseChristOurGod = registerNode<Basenode>({
+	id: '0AB15F1D-AAB3-4C70-8C04-F3A3E8E2010F',
+	users: [],
+	type: NodeType.Section,
+	value: textTheHymnLetUsPraiseChristOurGod.id,
+	valueType: ContentType.MultilingualText,
+	children: []
+});
+
+setChildren(chapterTheHymnsForTheTransfigurationOfChristBeforeTheReadingOfThePsalmAndTheGospel, [
+	[sectionTheHymnLetUsPraiseChristOurGod]
+]);
