@@ -358,8 +358,10 @@ working on the affected sections, and remove an item once it is resolved.
 6. **Merging the conclusions of the processions:** each procession
    (`sectionTheProcessionFor…`) currently has its own "The Conclusion of the
    Procession for …" and "The Concluding Hymn of the Procession for …"
-   sections (so far in `occasion-the-ascension-of-christ.ts` and
-   `occasion-the-resurrection-of-christ.ts`). Once all processions are
+   sections (so far in `occasion-the-ascension-of-christ.ts` and, for the
+   Resurrection, in `shared/section-the-conclusion-of-the-procession-for-the-resurrection-of-christ.ts`
+   and `shared/section-the-concluding-hymn-of-the-procession-for-the-resurrection-of-christ.ts`,
+   also used by the Sunday of Thomas). Once all processions are
    implemented including their texts, compare the conclusions; if they are
    always the same, merge them into shared sections in `shared/`. Can only be
    decided at the end, so don't merge them before.
